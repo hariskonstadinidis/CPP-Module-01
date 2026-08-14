@@ -1,19 +1,27 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   newZombie.cpp                                      :+:      :+:    :+:   */
+/*   HumanA.hpp                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: hkonstan <hkonstan@student.42.fr>          +#+  +:+       +#+        */
+/*   By: hariskon <hariskon@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/08/12 13:59:45 by hkonstan          #+#    #+#             */
-/*   Updated: 2026/08/12 14:55:56 by hkonstan         ###   ########.fr       */
+/*   Created: 2026/08/14 11:48:54 by hariskon          #+#    #+#             */
+/*   Updated: 2026/08/14 14:54:00 by hariskon         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "../include/Zombie.hpp"
+#pragma once
 
-Zombie* newZombie(std::string name)
-{
-	Zombie *dead_p = new Zombie(name);
-	return (dead_p);
-}
+# include "Weapon.hpp"
+
+class HumanA{
+    public:
+    HumanA(std::string name, Weapon& weapon);
+    ~HumanA();
+    void attack();
+    void setWeapon(Weapon& weapon);
+
+    private:
+    Weapon& weapon;
+    std::string name;
+};

@@ -1,24 +1,27 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   zombieHorde.cpp                                    :+:      :+:    :+:   */
+/*   HumanB.hpp                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: hkonstan <hkonstan@student.42.fr>          +#+  +:+       +#+        */
+/*   By: hariskon <hariskon@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/08/12 13:59:45 by hkonstan          #+#    #+#             */
-/*   Updated: 2026/08/12 19:15:35 by hkonstan         ###   ########.fr       */
+/*   Created: 2026/08/14 11:48:56 by hariskon          #+#    #+#             */
+/*   Updated: 2026/08/14 15:52:28 by hariskon         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "../include/Zombie.hpp"
+#pragma once
 
-Zombie* zombieHorde(int N, std::string name)
-{
-	Zombie *horde = new Zombie[N];
+# include "Weapon.hpp"
 
-	for (int i = 0; i < N; i++)
-	{
-		horde[i].baptize(name);
-	}
-	return (horde);
-}
+class HumanB{
+    public:
+    HumanB(std::string name);
+    ~HumanB();
+    void attack();
+    void setWeapon(Weapon& weapon);
+
+    private:
+    Weapon* weapon;
+    std::string name;
+};

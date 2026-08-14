@@ -3,10 +3,10 @@
 #                                                         :::      ::::::::    #
 #    Makefile                                           :+:      :+:    :+:    #
 #                                                     +:+ +:+         +:+      #
-#    By: hkonstan <hkonstan@student.42.fr>          +#+  +:+       +#+         #
+#    By: hariskon <hariskon@student.42.fr>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/08/12 13:55:01 by hkonstan          #+#    #+#              #
-#    Updated: 2026/08/12 19:01:39 by hkonstan         ###   ########.fr        #
+#    Updated: 2026/08/14 12:21:36 by hariskon         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -15,7 +15,7 @@ NAME = Moar_brainz
 CXX = c++
 CXXFLAGS = -Wall -Wextra -Werror
 
-SRC = src/Zombie.cpp src/zombieHorde.cpp src/main.cpp
+SRC = Zombie.cpp zombieHorde.cpp main.cpp
 OBJ = $(SRC:.cpp=.o)
 
 HEADERS = inlcude/Zombie.hpp

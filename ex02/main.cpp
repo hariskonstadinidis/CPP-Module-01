@@ -3,24 +3,27 @@
 /*                                                        :::      ::::::::   */
 /*   main.cpp                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: hkonstan <hkonstan@student.42.fr>          +#+  +:+       +#+        */
+/*   By: hariskon <hariskon@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/08/12 13:59:15 by hkonstan          #+#    #+#             */
-/*   Updated: 2026/08/12 18:02:58 by hkonstan         ###   ########.fr       */
+/*   Created: 2026/08/13 13:16:56 by hariskon          #+#    #+#             */
+/*   Updated: 2026/08/13 19:04:27 by hariskon         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "../include/Zombie.hpp"
+#include <iostream>
 
 int main()
 {
-	Zombie dead1("haris");
-	dead1.announce();
-	
-	Zombie *dead2 = newZombie("Abdul");
-	dead2->announce();
-	
-	randomChump("lastone");
-	delete(dead2);
-	return 0;
+    std::string str = "HI THIS IS BRAIN";
+    std::string& str_ref = str;
+    std::string* str_p = &str;
+
+    std::cout << &str << "\n";
+    std::cout << &str_ref << "\n";
+    std::cout << &str_p << "\n";
+    
+    std::cout << str << "\n";
+    std::cout << str_ref << "\n";
+    std::cout << *str_p << "\n";
+    return 0;
 }
