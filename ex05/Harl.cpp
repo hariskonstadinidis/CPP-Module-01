@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   Harl.cpp                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: hkonstan <hkonstan@student.42.fr>          +#+  +:+       +#+        */
+/*   By: hariskon <hariskon@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/08/19 16:43:14 by hkonstan          #+#    #+#             */
-/*   Updated: 2026/08/19 18:29:22 by hkonstan         ###   ########.fr       */
+/*   Updated: 2026/08/20 16:19:43 by hariskon         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,9 +14,12 @@
 
 void Harl::complain(std::string level)
 {
-	std::string arr[4] = {"DEBUG", "WARNING", "ERROR", "INFO"};
-	void (Harl::*func_ptr[4])() = {&Harl::debug, &Harl::warning, &Harl::error, &Harl::info};
-	(this->*func_ptr[arr->find(level)])();
+	int i;
+	std::string arr[4] = {"DEBUG", "INFO", "WARNING", "ERROR"};
+	void (Harl::*func_ptr[4])() = {&Harl::debug, &Harl::info, &Harl::warning, &Harl::error};
+	for (i = 0; i < 4 &&  arr[i] != level; i++){};
+	if (i < 4)
+		(this->*func_ptr[i])();
 }
 
 void Harl::debug(void)

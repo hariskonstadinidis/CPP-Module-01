@@ -3,14 +3,14 @@
 #                                                         :::      ::::::::    #
 #    Makefile                                           :+:      :+:    :+:    #
 #                                                     +:+ +:+         +:+      #
-#    By: hkonstan <hkonstan@student.42.fr>          +#+  +:+       +#+         #
+#    By: hariskon <hariskon@student.42.fr>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/08/12 13:55:01 by hkonstan          #+#    #+#              #
-#    Updated: 2026/08/19 18:10:37 by hkonstan         ###   ########.fr        #
+#    Updated: 2026/08/20 14:28:28 by hariskon         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
-NAME = Harl_filter
+NAME = Harl_2
 
 CXX = c++
 CXXFLAGS = -Wall -Wextra -Werror -MMD -MP -g

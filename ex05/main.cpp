@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   main.cpp                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: hkonstan <hkonstan@student.42.fr>          +#+  +:+       +#+        */
+/*   By: hariskon <hariskon@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/08/19 16:35:35 by hkonstan          #+#    #+#             */
-/*   Updated: 2026/08/19 18:28:32 by hkonstan         ###   ########.fr       */
+/*   Updated: 2026/08/20 14:26:50 by hariskon         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,15 +18,10 @@ int main(void)
 	std::string array[4] = {"DEBUG", "WARNING", "ERROR", "INFO"};
 	Harl harl;
 
-
-	// harl.complain("DEBUG");
-	// sleep(1);
-	harl.complain("WARNING");
-	sleep(1);
-	// harl.complain("ERROR");
-	// sleep(1);
-	// harl.complain("INFO");
-	// sleep(1);
-
+	for (int i = 0; i < 4; i = (i+1)%4)
+	{
+		harl.complain(array[i]);
+		sleep(1);
+	}
 	return 0;
 }

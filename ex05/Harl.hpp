@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   Harl.hpp                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: hkonstan <hkonstan@student.42.fr>          +#+  +:+       +#+        */
+/*   By: hariskon <hariskon@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/08/19 16:35:52 by hkonstan          #+#    #+#             */
-/*   Updated: 2026/08/19 18:28:48 by hkonstan         ###   ########.fr       */
+/*   Updated: 2026/08/20 14:31:18 by hariskon         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,14 +14,6 @@
 
 # include "Harl.hpp"
 # include <iostream>
-
-enum Level
-{
-    DEBUG,
-    WARNING,
-    ERROR,
-	INFO
-};
 
 class Harl{
 	public:
